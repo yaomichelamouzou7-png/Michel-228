@@ -1,2 +1,2 @@
-# Michel-228
-Un étudiant 
+# EduSmart 228 
+ Plateforme éducative intelligente avec intelligence artificielle 
